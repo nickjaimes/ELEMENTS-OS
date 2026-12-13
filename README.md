@@ -738,3 +738,10 @@ Validated by ChatGPT Safety Protocols
 ---
 
 This README and associated documents represent a living specification that evolves with the project. Last updated: December 5, 2025
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. ARCHITECTURAL OVERVIEW`
+2. `2. WHITE PAPER`
